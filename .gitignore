@@ -1,0 +1,35 @@
+# Environment variables
+.env
+
+# Virtual environments
+venv/
+.env/
+
+# Data files (may contain sensitive info) - but keep attack patterns and templates
+data/
+!data/attack_patterns.json
+!data/defense_templates.json
+
+# Logs
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# IDE files
+.idea/
+.vscode/
+
+# Score.json (round metadata, not project content)
+score.json
+
+# Temporary files
+tmp/
+temp/

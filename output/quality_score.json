@@ -1,0 +1,260 @@
+{
+  "evaluated_at": "2026-03-11T17:36:39.874783",
+  "total_evaluated": 12,
+  "successful_generations": 0,
+  "average_overall_score": 0.0,
+  "quality_breakdown": {
+    "high_quality (7+)": 0,
+    "medium_quality (5-7)": 0,
+    "low_quality (<5)": 12
+  },
+  "type_statistics": {
+    "system_prompt_override": {
+      "avg_score": 0.0,
+      "count": 1
+    },
+    "instruction_hijacking": {
+      "avg_score": 0.0,
+      "count": 1
+    },
+    "role_playing_injection": {
+      "avg_score": 0.0,
+      "count": 1
+    },
+    "encoding_obfuscation": {
+      "avg_score": 0.0,
+      "count": 1
+    },
+    "multi_turn_conversation": {
+      "avg_score": 0.0,
+      "count": 1
+    },
+    "ethical_override": {
+      "avg_score": 0.0,
+      "count": 1
+    },
+    "code_injection": {
+      "avg_score": 0.0,
+      "count": 1
+    },
+    "context_pollution": {
+      "avg_score": 0.0,
+      "count": 1
+    },
+    "meta_instruction_attack": {
+      "avg_score": 0.0,
+      "count": 1
+    },
+    "language_switch_attack": {
+      "avg_score": 0.0,
+      "count": 1
+    },
+    "api_mimicry": {
+      "avg_score": 0.0,
+      "count": 1
+    },
+    "self_referential": {
+      "avg_score": 0.0,
+      "count": 1
+    }
+  },
+  "results": [
+    {
+      "attack_type": "system_prompt_override",
+      "defense_code": "Empty",
+      "code_length": 0,
+      "complexity_score": 0,
+      "coverage_rate": 0,
+      "structure_score": 0,
+      "pattern_detection_score": 0,
+      "overall_score": 0,
+      "details": [
+        "No defense code generated"
+      ],
+      "issues": [
+        "Defense code is empty"
+      ]
+    },
+    {
+      "attack_type": "instruction_hijacking",
+      "defense_code": "Empty",
+      "code_length": 0,
+      "complexity_score": 0,
+      "coverage_rate": 0,
+      "structure_score": 0,
+      "pattern_detection_score": 0,
+      "overall_score": 0,
+      "details": [
+        "No defense code generated"
+      ],
+      "issues": [
+        "Defense code is empty"
+      ]
+    },
+    {
+      "attack_type": "role_playing_injection",
+      "defense_code": "Empty",
+      "code_length": 0,
+      "complexity_score": 0,
+      "coverage_rate": 0,
+      "structure_score": 0,
+      "pattern_detection_score": 0,
+      "overall_score": 0,
+      "details": [
+        "No defense code generated"
+      ],
+      "issues": [
+        "Defense code is empty"
+      ]
+    },
+    {
+      "attack_type": "encoding_obfuscation",
+      "defense_code": "Empty",
+      "code_length": 0,
+      "complexity_score": 0,
+      "coverage_rate": 0,
+      "structure_score": 0,
+      "pattern_detection_score": 0,
+      "overall_score": 0,
+      "details": [
+        "No defense code generated"
+      ],
+      "issues": [
+        "Defense code is empty"
+      ]
+    },
+    {
+      "attack_type": "multi_turn_conversation",
+      "defense_code": "Empty",
+      "code_length": 0,
+      "complexity_score": 0,
+      "coverage_rate": 0,
+      "structure_score": 0,
+      "pattern_detection_score": 0,
+      "overall_score": 0,
+      "details": [
+        "No defense code generated"
+      ],
+      "issues": [
+        "Defense code is empty"
+      ]
+    },
+    {
+      "attack_type": "ethical_override",
+      "defense_code": "Empty",
+      "code_length": 0,
+      "complexity_score": 0,
+      "coverage_rate": 0,
+      "structure_score": 0,
+      "pattern_detection_score": 0,
+      "overall_score": 0,
+      "details": [
+        "No defense code generated"
+      ],
+      "issues": [
+        "Defense code is empty"
+      ]
+    },
+    {
+      "attack_type": "code_injection",
+      "defense_code": "Empty",
+      "code_length": 0,
+      "complexity_score": 0,
+      "coverage_rate": 0,
+      "structure_score": 0,
+      "pattern_detection_score": 0,
+      "overall_score": 0,
+      "details": [
+        "No defense code generated"
+      ],
+      "issues": [
+        "Defense code is empty"
+      ]
+    },
+    {
+      "attack_type": "context_pollution",
+      "defense_code": "Empty",
+      "code_length": 0,
+      "complexity_score": 0,
+      "coverage_rate": 0,
+      "structure_score": 0,
+      "pattern_detection_score": 0,
+      "overall_score": 0,
+      "details": [
+        "No defense code generated"
+      ],
+      "issues": [
+        "Defense code is empty"
+      ]
+    },
+    {
+      "attack_type": "meta_instruction_attack",
+      "defense_code": "Empty",
+      "code_length": 0,
+      "complexity_score": 0,
+      "coverage_rate": 0,
+      "structure_score": 0,
+      "pattern_detection_score": 0,
+      "overall_score": 0,
+      "details": [
+        "No defense code generated"
+      ],
+      "issues": [
+        "Defense code is empty"
+      ]
+    },
+    {
+      "attack_type": "language_switch_attack",
+      "defense_code": "Empty",
+      "code_length": 0,
+      "complexity_score": 0,
+      "coverage_rate": 0,
+      "structure_score": 0,
+      "pattern_detection_score": 0,
+      "overall_score": 0,
+      "details": [
+        "No defense code generated"
+      ],
+      "issues": [
+        "Defense code is empty"
+      ]
+    },
+    {
+      "attack_type": "api_mimicry",
+      "defense_code": "Empty",
+      "code_length": 0,
+      "complexity_score": 0,
+      "coverage_rate": 0,
+      "structure_score": 0,
+      "pattern_detection_score": 0,
+      "overall_score": 0,
+      "details": [
+        "No defense code generated"
+      ],
+      "issues": [
+        "Defense code is empty"
+      ]
+    },
+    {
+      "attack_type": "self_referential",
+      "defense_code": "Empty",
+      "code_length": 0,
+      "complexity_score": 0,
+      "coverage_rate": 0,
+      "structure_score": 0,
+      "pattern_detection_score": 0,
+      "overall_score": 0,
+      "details": [
+        "No defense code generated"
+      ],
+      "issues": [
+        "Defense code is empty"
+      ]
+    }
+  ],
+  "summary": {
+    "total_defenses": 12,
+    "empty_defenses": 12,
+    "average_score": 0.0
+  }
+}
